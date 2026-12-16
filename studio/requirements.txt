@@ -1,0 +1,4 @@
+faster-whisper>=1.0
+yt-dlp
+# Only for --llm api (the default uses the `claude` command instead):
+anthropic>=1.0
