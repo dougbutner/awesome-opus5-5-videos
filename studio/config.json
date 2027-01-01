@@ -1,0 +1,16 @@
+{
+  "_note": "Look and limits for studio/make_videos.py. Where a video starts and ends stays in segment.py.",
+  "layout": "split",
+  "fps": 30,
+  "words": 3,
+  "caption_case": "upper",
+  "logo": "assets/logos/EASY.png",
+  "logo_width": 168,
+  "max_per_source": 3,
+  "max_seconds": 90,
+  "categories": [],
+  "llm": "auto",
+  "model": "claude-opus-5-5",
+  "fix_attempts": 2,
+  "standalone_seconds": 20
+}

@@ -1,0 +1,2 @@
+# Paste YouTube links here, one per line. Each run takes the first link,
+# makes up to max_per_source videos from it, then removes the link.

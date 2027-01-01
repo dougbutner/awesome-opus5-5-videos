@@ -1,1 +1,9 @@
 .DS_Store
+
+# studio: downloads, renders and scratch stay local
+studio/sources/
+studio/out/
+studio/.work/
+studio/node_modules/
+studio/.env
+__pycache__/
